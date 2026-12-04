@@ -1,2 +1,0 @@
-# myobjectdetaction
-smart river monitor 
